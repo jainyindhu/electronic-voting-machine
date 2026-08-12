@@ -1,0 +1,44 @@
+Expected Simulation Output
+
+========================================
+ELECTRONIC VOTING MACHINE SIMULATION
+========================================
+
+----------------------------------------
+FINAL VOTING RESULTS
+----------------------------------------
+Candidate A Votes = 2
+Candidate B Votes = 3
+Candidate C Votes = 1
+Candidate D Votes = 2
+----------------------------------------
+SIMULATION RESULT: PASS
+========================================
+
+Test Summary
+
+Candidate| Expected Votes
+Candidate A| 2
+Candidate B| 3
+Candidate C| 1
+Candidate D| 2
+
+Invalid Vote Test
+
+Two candidate buttons are pressed simultaneously:
+
+vote_A = 1
+vote_B = 1
+
+The system does not increment any counter and:
+
+vote_valid = 0
+
+Final Result
+
+Candidate A = 2
+Candidate B = 3
+Candidate C = 1
+Candidate D = 2
+
+SIMULATION RESULT: PASS
